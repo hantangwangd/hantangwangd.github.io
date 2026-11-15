@@ -447,7 +447,7 @@ MULTIPLE  -----------------------------> FIXED(a, b)
 ```text
 插入前数据流分布为 MULTIPLE 或 FIXED，插入后数据流分布变为了 SINGLE
 
-插入前数据流分布为 SINGLE 或 MULTIPLE，插入厚数据流分布变为了 FIXED(a, b)
+插入前数据流分布为 SINGLE 或 MULTIPLE，插入后数据流分布变为了 FIXED(a, b)
 ```
 
 因此，在 Local Exchange 插入之后，我们需要重新执行属性推导（derive properties）以得到新的数据流属性（StreamProperties）。
