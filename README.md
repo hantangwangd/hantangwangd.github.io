@@ -42,6 +42,8 @@ This site shares my insights and deep dives into the architecture and implementa
 
 - **[Presto 查询引擎内核详解：优化器体系与 CBO 框架](./zh/posts/2026-09-24-cbo-framework.md)** — *Presto Query Engine Kernel Deep Dive: Optimizer Architecture and the CBO Framework*
 
+- **[Presto 查询引擎内核详解：Iceberg Connector 基于分区值元数据的聚合优化](./zh/posts/2026-11-01-iceberg-partition-based-metadata-optimizer.md)** — *Presto Query Engine Kernel Deep Dive: Partition-Based Aggregation Optimization in the Iceberg Connector*
+
 ---
 
 ## License
