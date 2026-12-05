@@ -44,6 +44,8 @@ This site shares my insights and deep dives into the architecture and implementa
 
 - **[Presto 查询引擎内核详解：Iceberg Connector 基于分区值元数据的聚合优化](./zh/posts/2026-11-01-iceberg-partition-based-metadata-optimizer.md)** — *Presto Query Engine Kernel Deep Dive: Partition-Based Aggregation Optimization in the Iceberg Connector*
 
+- **[Presto 查询引擎内核详解：Iceberg Connector 基于文件统计信息的聚合下推](./zh/posts/2026-12-05-iceberg-file-statistics-based-aggregation-pushdown.md)** — *Presto Query Engine Kernel Deep Dive: File Statistics-Based Aggregation Pushdown in the Iceberg Connector*
+
 ---
 
 ## License
