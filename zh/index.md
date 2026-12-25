@@ -48,6 +48,8 @@ PrestoDB Committer | Presto-Iceberg Code Owner | Apache Iceberg Contributor
 
 - **[Presto 查询引擎内核详解：Iceberg Connector 基于文件统计信息的聚合下推](./posts/2026-12-05-iceberg-file-statistics-based-aggregation-pushdown.md)** — *Presto Query Engine Kernel Deep Dive: File Statistics-Based Aggregation Pushdown in the Iceberg Connector*
 
+- **[Presto 查询引擎内核详解：Coordinator 的异步并发模型](./posts/2026-12-25-presto-coordinator-concurrency-model.md)** — *Presto Query Engine Kernel Deep Dive: The Coordinator's Asynchronous Concurrency Model*
+
 ---
 
 ## 联系方式
