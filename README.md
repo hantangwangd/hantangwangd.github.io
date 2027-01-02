@@ -48,6 +48,8 @@ This site shares my insights and deep dives into the architecture and implementa
 
 - **[Presto 查询引擎内核详解：Coordinator 的异步并发模型](./zh/posts/2026-12-25-presto-coordinator-concurrency-model.md)** — *Presto Query Engine Kernel Deep Dive: The Coordinator's Asynchronous Concurrency Model*
 
+- **[Presto 查询引擎内核详解：内存与 Spill 调参实战](./zh/posts/2027-01-02-presto-memory-spill-tuning.md)** — *Presto Query Engine Kernel Deep Dive: Memory and Spill Tuning in Extremely Resource-Constrained Environments*
+
 ---
 
 ## License
